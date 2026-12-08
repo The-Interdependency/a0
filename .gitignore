@@ -12,3 +12,6 @@ recovery-codes/
 exports/private/
 .DS_Store
 __pycache__/
+*.env
+credentials.json
+.credentials
