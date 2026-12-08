@@ -1,5 +1,7 @@
 # A0 — phone-first BYOK chat website with comparison, files, voice, projects, OpenBao, and MCP tools
 
+This repository is being rebuilt from spec; the previous contents are in archive/ and files return only once their declared construction is verified.
+
 **Live URL (this VM): https://35.212.252.101.nip.io** — authenticated, responsive HTTPS website; owner sign-in only. See [docs/release.md](docs/release.md) for the deployed identities, [docs/acceptance.md](docs/acceptance.md) for A01–A24 results, and [operations/README.md](operations/README.md) for operator instructions.
 
 The original [specification](docs/a0-replacement-spec.md) and [Deep Code handoff](docs/deep-code-vm-handoff.md) own the product contracts; the implementation is committed in this repository under `apps/`, `packages/`, `operations/`, and `tests/`.
